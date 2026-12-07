@@ -1,0 +1,8 @@
+importingCountry,hsPrefix,dutyPercent,rateType,sourceName,sourceUrl,dateChecked,note
+India,091030,,MFN general rate,,,2026-12-05,"Turmeric. Look up on the India CBIC customs tariff (cbic.gov.in). Fill dutyPercent, sourceName, sourceUrl, then delete this text."
+India,090111,,MFN general rate,,,2026-12-05,"Coffee, not roasted. Look up on the India CBIC customs tariff (cbic.gov.in). Fill dutyPercent, sourceName, sourceUrl, then delete this text."
+India,100630,,MFN general rate,,,2026-12-05,"Rice, milled. Look up on the India CBIC customs tariff (cbic.gov.in). Fill dutyPercent, sourceName, sourceUrl, then delete this text."
+USA,091030,,MFN general rate,,,2026-12-05,"Turmeric. Look up on the US HTS at hts.usitc.gov (general rate). Also note any extra tariffs in the note. Fill dutyPercent, sourceName, sourceUrl, then delete this text."
+USA,090111,,MFN general rate,,,2026-12-05,"Coffee, not roasted. Look up on the US HTS at hts.usitc.gov (general rate). Also note any extra tariffs in the note. Fill dutyPercent, sourceName, sourceUrl, then delete this text."
+USA,100630,,MFN general rate,,,2026-12-05,"Rice, milled. Look up on the US HTS at hts.usitc.gov (general rate). Also note any extra tariffs in the note. Fill dutyPercent, sourceName, sourceUrl, then delete this text."
+USA,7108,,MFN general rate,,,2026-12-05,"Gold. Look up on the US HTS at hts.usitc.gov (general rate). Also note any extra tariffs in the note. Fill dutyPercent, sourceName, sourceUrl, then delete this text."
